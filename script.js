@@ -4,7 +4,7 @@ let media = 0;
 let quantidadeDeNumeros = -1;
 
 while (num != 0) {
-    num = Number(prompt("Digite um número:"));
+    num = Number(prompt("Digite um número: (Digite o número quando quiser parar)"));
     if (isNaN(num)) {
         alert("Digite um número!");
     } else {
