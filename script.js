@@ -10,7 +10,7 @@ while (num != 0) {
     } else {
         soma = soma + num;
         quantidadeDeNumeros = quantidadeDeNumeros + 1;
-        media = soma / quantidadeDeNumeros
+        media = soma / quantidadeDeNumeros;
 
     }
 } alert(`Quantidade de números digitados: ${quantidadeDeNumeros}
